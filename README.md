@@ -2,7 +2,7 @@
 
 AI/ML engineer. I build agent systems and ML models that hold up in production: leakage-safe validation, grounded generation, and a human approval gate in front of anything that acts.
 
-Senior AI Trainer at Mercor & Micro1 (frontier-LLM evaluation). B.Arch, IIT Roorkee, 2026. Based in Mumbai, open to AI/ML Engineer roles, on-site or remote.
+Senior AI Trainer at Mercor & Micro1 (frontier-LLM evaluation). Bachelors, IIT Roorkee, 2026. Based in Mumbai, open to AI/ML Engineer roles, on-site or remote.
 
 [Portfolio](https://mohitcr7.github.io/) · [LinkedIn](https://www.linkedin.com/in/mohit-chauhan-ab5396365) · c_manil@ar.iitr.ac.in
 
